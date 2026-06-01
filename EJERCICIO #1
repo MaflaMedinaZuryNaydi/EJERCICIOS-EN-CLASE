@@ -1,0 +1,32 @@
+Algoritmo NUMERO_ENTERO
+	  //realice un programa que lea un numero entero y verifique si es primo o no. A) desarrolle el diagrama de flujo describiendo los procesos a realizar. B) explique de manera descriptiva el proceso a desarrollar. C) desarrolle el codigo en pseint y suba su codigo al repositorio
+	  DEFINIR NUM , D, C , R COMO ENTERO 
+	 
+	  ESCRIBIR "INGRESE SU NUMERO"
+	  LEER NUM
+	 
+	  C = 0
+	  D = 1 
+	 
+	  MIENTRAS D <= NUM HACER 
+		  
+		  R <- NUM - ( NUM / D ) * D
+		 
+		  SI R = 0 ENTONCES 
+			  C <- C + 1 
+		  FinSi
+		 
+		  D <- D + 1 
+	 FinMientras
+	 
+	   SI C = 2 ENTONCES 
+		   
+		   ESCRIBIR "ESTE NUMERO ES PRIMO" 
+		  
+	   SINO
+		   
+		   ESCRIBIR "ESTE NUMERO NO ES PRIMO"
+		  
+	   FinSi
+FinAlgoritmo
+
